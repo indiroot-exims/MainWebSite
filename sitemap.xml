@@ -5,191 +5,191 @@
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
   <!-- ========== CORE PAGES ========== -->
-  <url><loc>https://www.indirootexims.com/index.html</loc><lastmod>2026-04-18</lastmod><priority>1.00</priority></url>
-  <url><loc>https://www.indirootexims.com/about-us.html</loc><lastmod>2026-04-18</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/our-product.html</loc><lastmod>2026-04-18</lastmod><priority>0.90</priority></url>
-  <url><loc>https://www.indirootexims.com/contact-us.html</loc><lastmod>2026-04-18</lastmod><priority>0.90</priority></url>
-  <url><loc>https://www.indirootexims.com/Orderterms.html</loc><lastmod>2026-04-01</lastmod><priority>0.50</priority></url>
+  <url><loc>https://www.indirootexims.com/index.html</loc><lastmod>2026-11-18</lastmod><priority>1.00</priority></url>
+  <url><loc>https://www.indirootexims.com/about-us.html</loc><lastmod>2026-11-18</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/our-product.html</loc><lastmod>2026-11-18</lastmod><priority>0.90</priority></url>
+  <url><loc>https://www.indirootexims.com/contact-us.html</loc><lastmod>2026-11-18</lastmod><priority>0.90</priority></url>
+  <url><loc>https://www.indirootexims.com/Orderterms.html</loc><lastmod>2026-11-01</lastmod><priority>0.50</priority></url>
 
   <!-- ========== MAIN PRODUCT PAGES (UPDATED - Names Changed) ========== -->
-  <url><loc>https://www.indirootexims.com/moringa-powder.html</loc><lastmod>2026-04-18</lastmod><priority>0.85</priority></url>
-  <url><loc>https://www.indirootexims.com/banana-powder.html</loc><lastmod>2026-04-18</lastmod><priority>0.85</priority></url>
-  <url><loc>https://www.indirootexims.com/amla-powder.html</loc><lastmod>2026-04-18</lastmod><priority>0.85</priority></url>
-  <url><loc>https://www.indirootexims.com/beetroot-powder.html</loc><lastmod>2026-04-18</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/lemongrass-powder.html</loc><lastmod>2026-04-18</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/neem-powder.html</loc><lastmod>2026-04-18</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/onion-powder.html</loc><lastmod>2026-04-18</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/wheatgrass-powder.html</loc><lastmod>2026-04-18</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/Spices.html</loc><lastmod>2026-04-01</lastmod><priority>0.70</priority></url>
- <url><loc>https://www.indirootexims.com/tomato-powder.html</loc><lastmod>2026-06-26</lastmod><priority>0.70</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder.html</loc><lastmod>2026-11-18</lastmod><priority>0.85</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-powder.html</loc><lastmod>2026-11-18</lastmod><priority>0.85</priority></url>
+  <url><loc>https://www.indirootexims.com/amla-powder.html</loc><lastmod>2026-11-18</lastmod><priority>0.85</priority></url>
+  <url><loc>https://www.indirootexims.com/beetroot-powder.html</loc><lastmod>2026-11-18</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/lemongrass-powder.html</loc><lastmod>2026-11-18</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/neem-powder.html</loc><lastmod>2026-11-18</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/onion-powder.html</loc><lastmod>2026-11-18</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/wheatgrass-powder.html</loc><lastmod>2026-11-18</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/Spices.html</loc><lastmod>2026-11-01</lastmod><priority>0.70</priority></url>
+ <url><loc>https://www.indirootexims.com/tomato-powder.html</loc><lastmod>2026-11-26</lastmod><priority>0.70</priority></url>
 
  <!-- ========== FREEZE DRIED POWDER - COUNTRY VARIANTS ========== -->
-<url><loc>https://www.indirootexims.com/freeze-dried-products.html</loc><lastmod>2026-07-25</lastmod><priority>0.70</priority></url>
-<url><loc>https://www.indirootexims.com/freeze-dried-fruit-powder-usa.html</loc><lastmod>2026-07-25</lastmod><priority>0.70</priority></url>
-<url><loc>https://www.indirootexims.com/freeze-dried-fruit-powder-uae.html</loc><lastmod>2026-07-25</lastmod><priority>0.70</priority></url>
-<url><loc>https://www.indirootexims.com/freeze-dried-fruit-powder-europe.html</loc><lastmod>2026-07-25</lastmod><priority>0.70</priority></url>
-<url><loc>https://www.indirootexims.com/freeze-dried-fruit-powder-kenya.html</loc><lastmod>2026-07-25</lastmod><priority>0.70</priority></url>
-<url><loc>https://www.indirootexims.com/freeze-dried-mango-powder.html</loc><lastmod>2026-07-25</lastmod><priority>0.70</priority></url>
-<url><loc>https://www.indirootexims.com/freeze-dried-banana-powder.html</loc><lastmod>2026-07-25</lastmod><priority>0.70</priority></url>
-<url><loc>https://www.indirootexims.com/freeze-dried-pineapple-powder.html</loc><lastmod>2026-07-25</lastmod><priority>0.70</priority></url>
+<url><loc>https://www.indirootexims.com/freeze-dried-products.html</loc><lastmod>2026-11-25</lastmod><priority>0.70</priority></url>
+<url><loc>https://www.indirootexims.com/freeze-dried-fruit-powder-usa.html</loc><lastmod>2026-11-25</lastmod><priority>0.70</priority></url>
+<url><loc>https://www.indirootexims.com/freeze-dried-fruit-powder-uae.html</loc><lastmod>2026-11-25</lastmod><priority>0.70</priority></url>
+<url><loc>https://www.indirootexims.com/freeze-dried-fruit-powder-europe.html</loc><lastmod>2026-11-25</lastmod><priority>0.70</priority></url>
+<url><loc>https://www.indirootexims.com/freeze-dried-fruit-powder-kenya.html</loc><lastmod>2026-11-25</lastmod><priority>0.70</priority></url>
+<url><loc>https://www.indirootexims.com/freeze-dried-mango-powder.html</loc><lastmod>2026-11-25</lastmod><priority>0.70</priority></url>
+<url><loc>https://www.indirootexims.com/freeze-dried-banana-powder.html</loc><lastmod>2026-11-25</lastmod><priority>0.70</priority></url>
+<url><loc>https://www.indirootexims.com/freeze-dried-pineapple-powder.html</loc><lastmod>2026-11-25</lastmod><priority>0.70</priority></url>
          
 
  <!-- ========== AMLA POWDER - COUNTRY VARIANTS ========== -->
-<url><loc>https://www.indirootexims.com/amla-powder-usa.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/amla-powder-australia.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/amla-powder-germany.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/amla-powder-japan.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/amla-powder-uae.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/amla-powder-uk.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/amla-powder-usa.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/amla-powder-australia.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/amla-powder-germany.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/amla-powder-japan.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/amla-powder-uae.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/amla-powder-uk.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
 
  <!-- ========== BEETROOT POWDER - COUNTRY VARIANTS ========== -->
-<url><loc>https://www.indirootexims.com/beetroot-powder-usa.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/beetroot-powder-australia.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/beetroot-powder-germany.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/beetroot-powder-japan.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/beetroot-powder-uae.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/beetroot-powder-uk.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/beetroot-powder-brazil.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/beetroot-powder-south-africa.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/beetroot-powder-vietnam.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/beetroot-powder-usa.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/beetroot-powder-australia.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/beetroot-powder-germany.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/beetroot-powder-japan.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/beetroot-powder-uae.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/beetroot-powder-uk.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/beetroot-powder-brazil.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/beetroot-powder-south-africa.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/beetroot-powder-vietnam.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
 
 <!-- ========== CHILLY POWDER - COUNTRY VARIANTS ========== -->
-<url><loc>https://www.indirootexims.com/chilly-powder.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/chilly-powder-france.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/chilly-powder-germany.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/chilly-powder-kenya.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/chilly-powder-oman.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/chilly-powder-spain.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/chilly-powder-uk.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/chilly-powder.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/chilly-powder-france.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/chilly-powder-germany.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/chilly-powder-kenya.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/chilly-powder-oman.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/chilly-powder-spain.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/chilly-powder-uk.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
 
 <!-- ========== CORIANDER POWDER - COUNTRY VARIANTS ========== -->
-<url><loc>https://www.indirootexims.com/chilly-powder.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/chilly-powder-france.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/chilly-powder-germany.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/chilly-powder-kenya.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/chilly-powder-oman.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/chilly-powder-spain.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/chilly-powder-uk.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/chilly-powder.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/chilly-powder-france.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/chilly-powder-germany.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/chilly-powder-kenya.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/chilly-powder-oman.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/chilly-powder-spain.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/chilly-powder-uk.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
 
 <!-- ========== GARLIC POWDER - COUNTRY VARIANTS ========== -->
-<url><loc>https://www.indirootexims.com/garlic-powder.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/garlic-powder-south-africa.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/garlic-powder-germany.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/garlic-powder-kenya.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/garlic-powder-saudi.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/garlic-powder-sri-lanka.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/garlic-powder-uae.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/garlic-powder.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/garlic-powder-south-africa.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/garlic-powder-germany.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/garlic-powder-kenya.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/garlic-powder-saudi.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/garlic-powder-sri-lanka.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/garlic-powder-uae.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
 
 <!-- ========== LEMONGRASS POWDER - COUNTRY VARIANTS ========== -->
-<url><loc>https://www.indirootexims.com/lemongrass-powder-canada.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/lemongrass-powder-japan.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/lemongrass-powder-germany.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/lemongrass-powder-uk.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/lemongrass-powder-usa.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/lemongrass-powder-uae.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/lemongrass-powder-canada.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/lemongrass-powder-japan.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/lemongrass-powder-germany.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/lemongrass-powder-uk.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/lemongrass-powder-usa.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/lemongrass-powder-uae.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
 
         
   <!-- ========== MORINGA POWDER - COUNTRY VARIANTS ========== -->
   <!-- Existing pages - names updated -->
-  <url><loc>https://www.indirootexims.com/moringa-powder-usa.html</loc><lastmod>2026-04-18</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/moringa-powder-uae.html</loc><lastmod>2026-07-10</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/moringa-powder-kenya.html</loc><lastmod>2026-07-15</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/moringa-powder-europe.html</loc><lastmod>2026-07-10</lastmod><priority>0.75</priority></url>
-  <url><loc>https://www.indirootexims.com/moringa-powder-uk.html</loc><lastmod>2026-04-18</lastmod><priority>0.75</priority></url>
-  <url><loc>https://www.indirootexims.com/moringa-powder-germany.html</loc><lastmod>2026-07-10</lastmod><priority>0.75</priority></url>
-  <url><loc>https://www.indirootexims.com/moringa-powder-france.html</loc><lastmod>2026-07-10</lastmod><priority>0.75</priority></url>
-  <url><loc>https://www.indirootexims.com/moringa-powder-italy.html</loc><lastmod>2026-07-15</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder-usa.html</loc><lastmod>2026-11-18</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder-uae.html</loc><lastmod>2026-11-10</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder-kenya.html</loc><lastmod>2026-11-15</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder-europe.html</loc><lastmod>2026-11-10</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder-uk.html</loc><lastmod>2026-11-18</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder-germany.html</loc><lastmod>2026-11-10</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder-france.html</loc><lastmod>2026-11-10</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder-italy.html</loc><lastmod>2026-11-15</lastmod><priority>0.75</priority></url>
   <!-- NEW pages - just created -->
-  <url><loc>https://www.indirootexims.com/moringa-powder-spain.html</loc><lastmod>2026-07-15</lastmod><priority>0.75</priority></url>
-  <url><loc>https://www.indirootexims.com/moringa-powder-belgium.html</loc><lastmod>2026-04-18</lastmod><priority>0.75</priority></url>
-  <url><loc>https://www.indirootexims.com/moringa-powder-netherlands.html</loc><lastmod>2026-07-15</lastmod><priority>0.75</priority></url>
-  <url><loc>https://www.indirootexims.com/moringa-powder-denmark.html</loc><lastmod>2026-07-10</lastmod><priority>0.75</priority></url>
-  <url><loc>https://www.indirootexims.com/moringa-powder-poland.html</loc><lastmod>2026-07-15</lastmod><priority>0.75</priority></url>
-  <url><loc>https://www.indirootexims.com/moringa-powder-sweden.html</loc><lastmod>2026-04-18</lastmod><priority>0.75</priority></url>
-  <url><loc>https://www.indirootexims.com/moringa-powder-austria.html</loc><lastmod>2026-07-15</lastmod><priority>0.75</priority></url>
-  <url><loc>https://www.indirootexims.com/moringa-powder-south-africa.html</loc><lastmod>2026-07-15</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder-spain.html</loc><lastmod>2026-11-15</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder-belgium.html</loc><lastmod>2026-11-18</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder-netherlands.html</loc><lastmod>2026-11-15</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder-denmark.html</loc><lastmod>2026-11-10</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder-poland.html</loc><lastmod>2026-11-15</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder-sweden.html</loc><lastmod>2026-11-18</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder-austria.html</loc><lastmod>2026-11-15</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-powder-south-africa.html</loc><lastmod>2026-11-15</lastmod><priority>0.75</priority></url>
 
 
   <!-- ========== BANANA POWDER - COUNTRY VARIANTS ========== -->
   <!-- Existing pages - names updated -->
-  <url><loc>https://www.indirootexims.com/banana-powder-usa.html</loc><lastmod>2026-07-08</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/banana-powder-uae.html</loc><lastmod>2026-07-07</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/banana-powder-kenya.html</loc><lastmod>2026-07-02</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/banana-powder-europe.html</loc><lastmod>2026-06-30</lastmod><priority>0.75</priority></url>
-  <url><loc>https://www.indirootexims.com/banana-powder-uk.html</loc><lastmod>2026-06-30</lastmod><priority>0.75</priority></url>
-  <url><loc>https://www.indirootexims.com/banana-powder-germany.html</loc><lastmod>2026-07-01</lastmod><priority>0.75</priority></url>
-  <url><loc>https://www.indirootexims.com/banana-powder-france.html</loc><lastmod>2026-07-01</lastmod><priority>0.75</priority></url>
-  <url><loc>https://www.indirootexims.com/banana-powder-italy.html</loc><lastmod>2026-07-02</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-powder-usa.html</loc><lastmod>2026-11-08</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-powder-uae.html</loc><lastmod>2026-11-07</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-powder-kenya.html</loc><lastmod>2026-11-02</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-powder-europe.html</loc><lastmod>2026-11-30</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-powder-uk.html</loc><lastmod>2026-11-30</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-powder-germany.html</loc><lastmod>2026-11-01</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-powder-france.html</loc><lastmod>2026-11-01</lastmod><priority>0.75</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-powder-italy.html</loc><lastmod>2026-11-02</lastmod><priority>0.75</priority></url>
   <!-- NEW pages - just created -->
-  <url><loc>https://www.indirootexims.com/banana-powder-netherlands.html</loc><lastmod>2026-07-06</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/banana-powder-spain.html</loc><lastmod>2026-07-06</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/banana-powder-sweden.html</loc><lastmod>2026-07-07</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/banana-powder-poland.html</loc><lastmod>2026-07-06</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/banana-powder-austria.html</loc><lastmod>2026-07-02</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/banana-powder-denmark.html</loc><lastmod>2026-07-01</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/banana-powder-belgium.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-powder-netherlands.html</loc><lastmod>2026-11-06</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-powder-spain.html</loc><lastmod>2026-11-06</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-powder-sweden.html</loc><lastmod>2026-11-07</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-powder-poland.html</loc><lastmod>2026-11-06</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-powder-austria.html</loc><lastmod>2026-11-02</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-powder-denmark.html</loc><lastmod>2026-11-01</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-powder-belgium.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
 
   <!-- ========== NEEM POWDER - COUNTRY VARIANTS ========== -->
-<url><loc>https://www.indirootexims.com/neem-powder-kenya.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/neem-powder-saudi.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/neem-powder-germany.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/neem-powder-sri-lanka.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/neem-powder-south-africa.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/neem-powder-uae.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>      
+<url><loc>https://www.indirootexims.com/neem-powder-kenya.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/neem-powder-saudi.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/neem-powder-germany.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/neem-powder-sri-lanka.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/neem-powder-south-africa.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/neem-powder-uae.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>      
 
  <!-- ========== ONION POWDER - COUNTRY VARIANTS ========== -->
-<url><loc>https://www.indirootexims.com/onion-powder-kenya.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/onion-powder-saudi.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/onion-powder-germany.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/onion-powder-sri-lanka.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/onion-powder-south-africa.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/onion-powder-uae.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>    
+<url><loc>https://www.indirootexims.com/onion-powder-kenya.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/onion-powder-saudi.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/onion-powder-germany.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/onion-powder-sri-lanka.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/onion-powder-south-africa.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/onion-powder-uae.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>    
 
  <!-- ========== TOMATO POWDER - COUNTRY VARIANTS ========== -->
-<url><loc>https://www.indirootexims.com/tomato-powder-kenya.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/tomato-powder-saudi.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/tomato-powder-germany.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/tomato-powder-sri-lanka.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/tomato-powder-south-africa.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/tomato-powder-uae.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>    
+<url><loc>https://www.indirootexims.com/tomato-powder-kenya.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/tomato-powder-saudi.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/tomato-powder-germany.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/tomato-powder-sri-lanka.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/tomato-powder-south-africa.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/tomato-powder-uae.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>    
 
 <!-- ========== TURMERIC POWDER - COUNTRY VARIANTS ========== -->
-<url><loc>https://www.indirootexims.com/turmeric-powder.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/turmeric-powder-france.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/turmeric-powder-germany.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/turmeric-powder-kenya.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/turmeric-powder-oman.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/turmeric-powder-spain.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/turmeric-powder-uk.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/turmeric-powder.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/turmeric-powder-france.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/turmeric-powder-germany.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/turmeric-powder-kenya.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/turmeric-powder-oman.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/turmeric-powder-spain.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/turmeric-powder-uk.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
 
   <!-- ========== WHEATGRASS POWDER - COUNTRY VARIANTS ========== -->
-<url><loc>https://www.indirootexims.com/wheatgrass-powder-usa.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/wheatgrass-powder-uk.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/wheatgrass-powder-germany.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/wheatgrass-powder-australia.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/wheatgrass-powder-japan.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>
-<url><loc>https://www.indirootexims.com/wheatgrass-powder-uae.html</loc><lastmod>2026-10-28</lastmod><priority>0.80</priority></url>      
+<url><loc>https://www.indirootexims.com/wheatgrass-powder-usa.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/wheatgrass-powder-uk.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/wheatgrass-powder-germany.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/wheatgrass-powder-australia.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/wheatgrass-powder-japan.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>
+<url><loc>https://www.indirootexims.com/wheatgrass-powder-uae.html</loc><lastmod>2026-11-28</lastmod><priority>0.80</priority></url>      
 
 
   <!-- ========== RECIPE PAGES ========== -->
-  <url><loc>https://www.indirootexims.com/moringa-recipie.html</loc><lastmod>2026-04-01</lastmod><priority>0.60</priority></url>
-  <url><loc>https://www.indirootexims.com/banana-recipes.html</loc><lastmod>2026-04-01</lastmod><priority>0.60</priority></url>
+  <url><loc>https://www.indirootexims.com/moringa-recipie.html</loc><lastmod>2026-11-01</lastmod><priority>0.60</priority></url>
+  <url><loc>https://www.indirootexims.com/banana-recipes.html</loc><lastmod>2026-11-01</lastmod><priority>0.60</priority></url>
 
   <!-- ========== BLOG PAGES ========== -->
-  <url><loc>https://www.indirootexims.com/blog/tomato-powder-india-export-2026.html</loc><lastmod>2026-09-02</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/blog/index.html</loc><lastmod>2026-04-18</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/blog/amla-powder-india-export-secret.html</loc><lastmod>2026-04-18</lastmod><priority>0.85</priority></url>
-  <url><loc>https://www.indirootexims.com/blog/beetroot-powder-benefits.html</loc><lastmod>2026-04-18</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/blog/bulk-banana-powder-sourcing.html</loc><lastmod>2026-04-18</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/blog/raw-vs-ripe-banana-powder.html</loc><lastmod>2026-04-18</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/blog/signature-grade-moringa.html</loc><lastmod>2026-04-18</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/blog/lab-verified-moringa-powder.html</loc><lastmod>2026-04-18</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/blog/moringa-miracle-tree.html</loc><lastmod>2026-04-18</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/blog/banana-powder-nutrition.html</loc><lastmod>2026-04-18</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/blog/organic-moringa-powder-benefits.html</loc><lastmod>2026-04-18</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/blog/banana-powder-2026-multi-industry.html</loc><lastmod>2026-05-14</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/blog/turmeric-curcumin-india-export-2026.html</loc><lastmod>2026-06-26</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/blog/freeze-dried-products-india-export-2026.html</loc><lastmod>2026-08-03</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/blog/onion-powder-india-export-2026.html</loc><lastmod>2026-08-11</lastmod><priority>0.80</priority></url>
-  <url><loc>https://www.indirootexims.com/blog/lemongrass-powder-india-export-2026.html</loc><lastmod>2026-08-14</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/blog/tomato-powder-india-export-2026.html</loc><lastmod>2026-11-02</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/blog/index.html</loc><lastmod>2026-11-18</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/blog/amla-powder-india-export-secret.html</loc><lastmod>2026-11-18</lastmod><priority>0.85</priority></url>
+  <url><loc>https://www.indirootexims.com/blog/beetroot-powder-benefits.html</loc><lastmod>2026-11-18</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/blog/bulk-banana-powder-sourcing.html</loc><lastmod>2026-11-18</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/blog/raw-vs-ripe-banana-powder.html</loc><lastmod>2026-11-18</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/blog/signature-grade-moringa.html</loc><lastmod>2026-11-18</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/blog/lab-verified-moringa-powder.html</loc><lastmod>2026-11-18</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/blog/moringa-miracle-tree.html</loc><lastmod>2026-11-18</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/blog/banana-powder-nutrition.html</loc><lastmod>2026-11-18</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/blog/organic-moringa-powder-benefits.html</loc><lastmod>2026-11-18</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/blog/banana-powder-2026-multi-industry.html</loc><lastmod>2026-11-14</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/blog/turmeric-curcumin-india-export-2026.html</loc><lastmod>2026-11-26</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/blog/freeze-dried-products-india-export-2026.html</loc><lastmod>2026-11-03</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/blog/onion-powder-india-export-2026.html</loc><lastmod>2026-11-11</lastmod><priority>0.80</priority></url>
+  <url><loc>https://www.indirootexims.com/blog/lemongrass-powder-india-export-2026.html</loc><lastmod>2026-11-14</lastmod><priority>0.80</priority></url>
 </urlset>
